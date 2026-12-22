@@ -1,6 +1,6 @@
-import Movies from "./Movies.jsx";
+import Movies, { type Movie } from "./Movies.tsx";
 
-const movies = [
+const movies: Movie[] = [
   {
     id: 1,
     name: "Fast and Furious: Tokyo Drift",

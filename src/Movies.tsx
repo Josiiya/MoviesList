@@ -1,4 +1,22 @@
-function MovieCard(props) {
+export interface Movie {
+  id: number;
+  name: string;
+  showRating: number;
+  showReleaseYear: number;
+  genre: string;
+  description: string;
+  isShowing: boolean;
+}
+
+type MovieCardProps = Omit<Movie, "id">;
+
+interface MoviesProps {
+  titleSite: string;
+  favouritesDescription: string;
+  movies: Movie[];
+}
+
+function MovieCard(props: MovieCardProps) {
   return (
     <div className="movies">
         <div className="movieTitle">
@@ -18,7 +36,7 @@ function MovieCard(props) {
   );
 }
 
-export default function Movies(props) {
+export default function Movies(props: MoviesProps) {
   return (
     <section className="movieSection">
         <div className="siteheader">

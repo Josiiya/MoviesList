@@ -28,15 +28,15 @@ Then open the local URL Vite prints, usually http://localhost:5173.
 
 ```
 src/
-├── main.jsx      # Entry point, renders <App />
-├── App.jsx       # Holds the movie list and passes it to <Movies />
-├── Movies.jsx    # Movies section and MovieCard component
+├── main.tsx      # Entry point, renders <App />
+├── App.tsx       # Holds the movie list and passes it to <Movies />
+├── Movies.tsx    # Movies section and MovieCard component
 └── index.css     # Styles for the page, grid and cards
 ```
 
 ## Adding a movie
 
-Add an object to the `movies` array in `src/App.jsx`:
+Add an object to the `movies` array in `src/App.tsx`:
 
 ```js
 {
