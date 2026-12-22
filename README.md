@@ -1,16 +1,51 @@
-# React + Vite
+# Movie Favourites
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A small React app that shows a list of favourite movies as cards. Each card has the movie's title, release year, rating, genre, a short description and whether it's showing in cinemas now.
 
-Currently, two official plugins are available:
+Built with React 19 and Vite.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Getting started
 
-## React Compiler
+You need [Node.js](https://nodejs.org/) installed.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm install
+npm run dev
+```
 
-## Expanding the Oxlint configuration
+Then open the local URL Vite prints, usually http://localhost:5173.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Scripts
+
+| Command           | What it does                            |
+| ----------------- | --------------------------------------- |
+| `npm run dev`     | Start the dev server with hot reload    |
+| `npm run build`   | Build the app for production in `dist/` |
+| `npm run preview` | Preview the production build locally    |
+| `npm run lint`    | Check the code with Oxlint              |
+
+## Project structure
+
+```
+src/
+├── main.jsx      # Entry point, renders <App />
+├── App.jsx       # Holds the movie list and passes it to <Movies />
+├── Movies.jsx    # Movies section and MovieCard component
+└── index.css     # Styles for the page, grid and cards
+```
+
+## Adding a movie
+
+Add an object to the `movies` array in `src/App.jsx`:
+
+```js
+{
+  id: 4,                       // must be unique
+  name: "Movie Title",
+  showRating: 4.5,
+  showReleaseYear: 2024,
+  genre: "Drama, Comedy",
+  description: "A short summary of the movie.",
+  isShowing: false,            // true shows "Now Showing" in green
+},
+```
