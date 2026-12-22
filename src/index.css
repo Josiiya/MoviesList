@@ -1,5 +1,6 @@
 body {
   background-color: #0F1115;
+  font-family: sans-serif;
 }
 
 .movieTitle{
@@ -14,6 +15,11 @@ body {
   line-height: 1.5;
 }
 
+.movieGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+}
 .movies{
   border: 1px solid #ccc;
   padding: 10px;
@@ -21,23 +27,20 @@ body {
   margin-bottom: 10px;
   background-color: #1A1C23;
   color: #9CA3AF;
-  font-family: sans-serif;
   font-weight: bold;
 }
 
 .movieSection{
-  
   font-weight: bold;
   padding: 20px;
-  background-color: #0F1115;
 }
 
 .siteheader{
   font-size: 1.5em;
   color: #9CA3AF;
   padding: 20px;
-  text-align: Center;
-  font-family: sans-serif;
+  text-align: center;
+
   font-weight: bold;
 }
 
